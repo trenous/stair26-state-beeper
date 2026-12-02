@@ -1,0 +1,19 @@
+name: Check machine and proof
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - name: Check the first four beeps
+        run: diff -u <(printf '%s\n' 12 16 56 60) <(python3 trace.py 64)
+        shell: bash
+      - name: Install the pinned Lean toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y elan
+          elan toolchain install "$(cat lean-toolchain)"
+      - name: Verify the certificate
+        run: ./verify.sh

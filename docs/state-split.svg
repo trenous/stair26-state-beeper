@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 182" role="img" aria-labelledby="title desc">
+  <title id="title">Two arrivals with identical continuations</title>
+  <desc id="desc">State 11 reading zero enters state 26 and beeps. State 5 or 19 reading one enters state 2 silently. From either destination, reading zero leads right to 22 and reading one leads left to 8. Both write zero.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#41524d"/></marker>
+  </defs>
+  <rect width="760" height="182" rx="12" fill="#f7faf8"/>
+  <g fill="none" stroke="#41524d" stroke-width="1.8" marker-end="url(#arrow)">
+    <path d="M171 55H277"/><path d="M171 129H277"/>
+    <path d="M416 55H442Q455 55 455 71V89H479"/><path d="M416 129H442Q455 129 455 113V95H479"/>
+  </g>
+  <g font-family="system-ui,sans-serif" fill="#1c2d27">
+    <g font-size="15"><text x="18" y="59">State 11 reads 0</text><text x="18" y="133">State 5 or 19 reads 1</text></g>
+    <g font-size="13" text-anchor="middle"><text x="222" y="44">write 1, left</text><text x="222" y="118">write 1, left</text></g>
+    <rect x="283" y="32" width="130" height="46" rx="23" fill="#d5eee0" stroke="#276844"/>
+    <rect x="283" y="106" width="130" height="46" rx="5" fill="#fff" stroke="#73867e"/>
+    <g font-size="15" font-weight="600" text-anchor="middle"><text x="348" y="61">26 · beep</text><text x="348" y="135">2 · silent</text></g>
+    <rect x="484" y="40" width="258" height="104" rx="7" fill="#fff" stroke="#73867e"/>
+    <text x="500" y="69" font-size="15" font-weight="600">From either state</text>
+    <g font-size="14"><text x="500" y="96">Read 0: write 0, right to 22</text><text x="500" y="119">Read 1: write 0, left to 8</text></g>
+  </g>
+</svg>
